@@ -1,0 +1,8 @@
+[package]
+name = "calculatring"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+regex = "1"
+criterion = "0.4"
